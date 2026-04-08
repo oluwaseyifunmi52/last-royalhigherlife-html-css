@@ -1,0 +1,385 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background: #f5f7fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0a1931;
+    padding: 20px 50px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    color: blue;
+    display: flex;
+        background: linear-gradient(rgba(168, 12, 12, 0.5), rgba(0,0,0,0.5)),
+                url("./nav\ pic\ 1.png") ;
+}
+
+nav img{
+    border-radius: 50%;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+}
+
+nav ul li{
+    margin-left: 20px;
+}
+
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover{
+    color: #fca311;
+}
+
+
+section{
+    padding: 50px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+h1, h2, h3, h4{
+    margin-bottom: 15px;
+    color: #0a1931;
+}
+
+p{
+    margin-bottom: 15px;
+}
+
+
+#home{
+    text-align: center;
+    justify-content: center;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url("./welcome.avif");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+
+#home h1{
+    font-size: 40px;
+    color: #14213d;
+    text-align: center;
+  
+}
+
+.Mission,.mission-project{
+    max-width: 1000px;
+    margin: auto;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+               url("./background\ pic.png");
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    color: #f5f7fa;
+    justify-content: space-between;
+    display: grid;
+    gap: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+
+
+#Mission h1, #mission-project h1{
+    text-align: center;
+    font-size: 35px;
+    color:burlywood;
+    margin-bottom: 20px;
+}
+
+#Mission h2, #mission-project h2{
+    margin-top: 25px;
+    color:#b98a3e;
+}
+
+#Mission h3, #mission-project h3{
+    margin-top: 25px;
+    color: #fca311;
+    border-left: 4px solid #fca311;
+    padding-left: 10px;
+}
+
+
+#Mission p, #mission-project p{
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+
+#mission-project h3 + p,
+#mission-project h3 + p + p{
+    background: #fafafa;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+#mission-project h3 + p:hover{
+    transform: translateY(-5px);
+}
+
+
+#mission-project a{
+    color: #a67424;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+#mission-project a:hover{
+    text-decoration: underline;
+}
+
+
+    #Mission h1, #mission-project h1{
+        font-size: 28px;
+    }
+
+
+.form-box {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 25px 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    
+}
+
+
+.donation-container .form-box {
+    background-color: #256fab; 
+     background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+               url("");
+}
+
+.contact-container .form-box {
+    background-color: #c67b2b; 
+     background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+               url("./background\ pic.png");
+}
+
+
+.form-box h1, .form-box h2, .form-box h3 {
+    text-align: center;
+    color: #14213d;
+    margin-bottom: 20px;
+}
+
+.form-box input,
+.form-box textarea,
+.form-box select {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+
+.form-box input:focus,
+.form-box textarea:focus,
+.form-box select:focus {
+    outline: none;
+    border-color: #fca311;
+    box-shadow: 0 0 5px rgba(252,163,17,0.5);
+}
+
+.form-box button {
+    background-color: #fca311;
+    color: #fff;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.form-box button:hover {
+    background-color: #e59400;
+}
+
+
+.name input {
+    width: calc(50% - 5px);
+}
+
+
+
+.video-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+video{
+    width: 100%;
+    border-radius: 10px;
+}
+
+
+.Image-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 10px;
+}
+
+.Image-container img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.Image-container img:hover{
+    transform: scale(1.05);
+}
+
+
+#Contact button{
+    margin: 10px 10px 10px 0;
+}
+
+
+.Message-container{
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+                url("https://picsum.photos/1200/800?grayscale");
+    background-size: cover;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+.Message-container h3{
+    color: #fca311;
+}
+
+.Form-box3{
+    padding: 40px 20px;
+    background: #f3e6fc; /
+}
+
+
+.Form-box3{
+    max-width: 500px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.Form-box3 h3{
+    text-align: center;
+    color: #14213d;
+}
+
+
+.Form-box3 p{
+    text-align: center;
+    font-size: 14px;
+    color: #555;
+}
+
+
+.Form-box3 button{
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+
+.Form-box3 input,
+.Form-box3 textarea{
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+
+.Form-box3 input:focus,
+.Form-box3 textarea:focus{
+    outline: none;
+    border-color: #fca311;
+    box-shadow: 0 0 5px rgba(252,163,17,0.5);
+}
+
+
+.name{
+    display: flex;
+    gap: 10px;
+}
+
+
+.Form-box3 button{
+    width: 100%;
+    margin-top: 15px;
+    padding: 12px;
+    background: #14213d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.Form-box3 button:hover{
+    background: #1f3b73;
+}
+
+
+footer{
+    text-align: center;
+    padding: 20px;
+    background: #0a1931;
+    color: white;
+    margin-top: 40px;
+}
+
+
+@media(max-width: 768px){
+    nav{
+        flex-direction: column;
+    }
+
+}
+html {
+    scroll-behavior: smooth;
+}
+
+
+
