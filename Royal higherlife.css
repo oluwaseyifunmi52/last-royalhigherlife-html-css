@@ -10,8 +10,9 @@ body{
     background: #f5f7fa;
     color: #333;
     line-height: 1.6;
-}
+    font-size: 14px;
 
+}
 
 nav { 
     display: flex;
@@ -23,7 +24,6 @@ nav {
     z-index: 1000;
     color: blue;
     display: flex;
-    justify-content: space-between;
     background : no-repeat; 
     background-color: #1f3b73;
     border-radius: 30px;
@@ -57,7 +57,6 @@ nav ul li a:hover{
 
 section{
     padding: 50px 20px;
-    /* margin: ; */
 }
 
 h1, h2, h3, h4{
@@ -85,6 +84,10 @@ p{
     border-radius: 50px;
     height: 70vh;
     padding: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 
 }
 
@@ -122,9 +125,6 @@ p{
        font-size: 16px;
        color: black;
    }
-
-
- 
 
  .card h2,
  .card h3 {
@@ -212,7 +212,6 @@ p{
         background: #b17806;
     }
 
-
  .about-section {
      position: relative;
      background: url('./welcome pics.jpeg') center/cover no-repeat;
@@ -220,7 +219,6 @@ p{
      border-radius: 20px;
      overflow: hidden;
  }
-
 
  .overlay {
      position: absolute;
@@ -234,7 +232,6 @@ p{
      padding: 20px;
  }
 
- 
  .overlay h1 {
      font-size: 42px;
      font-weight: 700;
@@ -242,8 +239,6 @@ p{
      margin-bottom: 12px;
      letter-spacing: 1px;
  }
-
-
  .overlay p {
      max-width: 650px;
      font-size: 16px;
@@ -255,7 +250,6 @@ p{
      border-radius: 14px;
      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
  }
-
  .container {
      position: relative;
      max-width: 1100px;
@@ -265,19 +259,15 @@ p{
      gap: 25px;
      margin-top: 180px;
  }
-
-
  #mission-project {
      padding: 80px 20px;
      background: linear-gradient(to bottom, #f8fafc, #eef2f7);
  }
-
  .mission-container {
      max-width: 1000px;
      margin: auto;
      text-align: center;
  }
-
  .mission-container h1 {
      font-size: 34px;
      color: #0b3d2e;
@@ -345,27 +335,6 @@ p{
      flex-wrap: wrap;
      justify-content: center;
      gap: 10px;
- }
-
-
- @media (max-width: 768px) {
-
-     .overlay h1 {
-         font-size: 28px;
-     }
-
-     .overlay p {
-         font-size: 14px;
-     }
-
-     .container {
-         margin-top: 140px;
-     }
-
-     .cta-buttons {
-         flex-direction: column;
-         align-items: center;
-     }
  }
 
 
@@ -1219,29 +1188,33 @@ button:hover {
     font-size: 14px;
     color: #aaa;
 }
-@media (max-width: 768px) {
-    nav {
-        flex-direction: column;
-        text-align: center;
-    }
-
-    .amount-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    h1 {
-        font-size: 20px;
-    }
-}
-
-@media (max-width: 1024px) {
-    .amount-grid {
-        grid-template-columns: repeat(3, 1fr);
-    }
-}
 
 html {
     scroll-behavior: smooth;
+}
+
+@media (max-width: 300px) {
+
+    nav {
+        flex-direction: column;
+    }
+
+    nav ul {
+        flex-direction: column;
+        width: 100%;
+        display: none;
+        background: #1f3b73;
+        text-align: center;
+    }
+
+    nav ul.active {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: block;
+        margin-top: 10px;
+    }
 }
 
 
