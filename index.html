@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Royal Higher Life Christian Ministries (Outreach)</title>
     <link rel="stylesheet" href="Royal higherlife.css">
-    <script src="royal java.js"></script>
+    
 </head>
 <body>
 
@@ -236,7 +236,7 @@
             <h1>Royal Higher Life Christian Ministries Outreach</h1>
             <p class="subtitle">Support the mission with your giving</p>
     
-            <!-- Suggested Amount -->
+            
             <div class="form-group">
                 <label>Suggested Amount</label>
     
@@ -249,7 +249,7 @@
                 </div>
             </div>
     
-            <!-- Custom Amount -->
+            
             <div class="form-group">
                 <label>Custom Amount</label>
                 <input type="number" id="customAmount" placeholder="Enter amount">
@@ -315,23 +315,40 @@
             
                 </select>
             </div>
-    
+    <div class="form-group">
+        <label>Purpose</label>
+        <select id="purpose">
+            <option>Church Planting</option>
+            <option>Evangelism</option>
+            <option>Community Support</option>
+            <option>Bible Distribution</option>
+            <option>Youth Ministry</option>
+            <option>Children Ministry</option>
+            <option>Mission Outreach</option>
+            <option>Media & Technology</option>
+            <option>Building Project</option>
+            <option>Welfare & Support</option>
+            <option>Education Support</option>
+            <option>Feeding Program</option>
+            <option>Medical Outreach</option>
+            <option>Special Seed / Donation</option>
+        </select>
+    </div>
+
             
-            <div class="form-group">
-                <label>Purpose</label>
-                <select id="purpose">
-                    <option>Church Planting</option>
-                    <option>Evangelism</option>
-                    <option>Community Support</option>
-                    <option>Bible Distribution</option>
-                </select>
-            </div>
+            
     
             
             <div class="form-group">
                 <label>Payment Method</label>
                 <select id="payment">
-                    <option>Paystack</option>
+                    <option value="paystack">Paystack (Card / Bank / USSD)</option>
+                    <option value="flutterwave">Flutterwave (International)</option>
+                    <option value="card">Debit/Credit Card</option>
+                    <option value="bank">Bank Transfer</option>
+                    <option value="ussd">USSD Payment</option>
+                    <option value="qr">QR Code Payment</option>
+                    <option value="whatsapp">WhatsApp Assistance</option>
                 </select>
             </div>
     
@@ -446,11 +463,29 @@
                 <source src="./WhatsApp Video 2026-03-22 at 06.40.02.mp4" type="video/mp4">
             </video>
         </div>
+</section>
 
-        
-        
+<section class="pro-live-section">
+
+    <div id="livePopup" class="live-popup hidden">
+        🔴 Live Now: <span id="popupTitle">Main Service</span>
+    </div>
+
+    <div class="now-playing">
+        🎬 Now Playing: <span id="nowTitle">Checking live stream...</span>
+    </div>
+
+    <div class="video-area">
+        <iframe id="liveFrame" allowfullscreen></iframe>
+    </div>
+
+    <div class="chat-area">
+        <h3>💬 Live Chat</h3>
+        <iframe id="chatFrame"></iframe>
+    </div>
 
 </section>
+
 
 <section id="Image" class="gallery-section">
 
@@ -688,7 +723,7 @@
                 Your request will be kept confidential and handled with care.
             </p>
     
-            <!-- NAME -->
+        
             <div class="input-group">
                 <label>Name</label>
                 <div class="row">
@@ -697,13 +732,13 @@
                 </div>
             </div>
     
-            <!-- EMAIL -->
+            
             <div class="input-group">
                 <label>Email Address</label>
                 <input type="email" name="email" placeholder="Email Address" required>
             </div>
     
-            <!-- PHONE -->
+            
             <div class="input-group">
                 <label>Phone Number</label>
                 <input type="tel" name="phone" placeholder="+234 Phone Number" required>
@@ -721,7 +756,7 @@
             </small>
         </div>
     
-            <!-- CATEGORY -->
+            
             <div class="input-group">
                 <label>Category of Prayer</label>
                 <select name="category" required>
@@ -737,9 +772,8 @@
             <button type="submit">Submit Prayer</button>
     
         </form>
-    
     </section>
-
+    
 <section class="contact-section">
     <div class="contact-wrapper">
         <h2>Connect With Us</h2>
@@ -788,6 +822,7 @@
         </a>
     </div>
 </section>
+
 <footer class="footer">
     <div class="footer-container">
 
@@ -795,6 +830,7 @@
             <h2>Royal Higher Life</h2>
             <p>Empowering lives through faith, outreach, and impact.</p>
         </div>
+
 
         <div class="footer-links">
             <h3>Quick Links</h3>

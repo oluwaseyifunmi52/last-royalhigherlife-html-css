@@ -26,7 +26,11 @@ nav {
     display: flex;
     background : no-repeat; 
     background-color: #1f3b73;
-    border-radius: 30px;
+    border-radius: 30px; 
+    /* flex-wrap: wrap; */
+    box-shadow: #000000 0px 30px 60px -10px, #000000 0px 18px 36px -18px;
+        
+
         
 }
 
@@ -53,6 +57,8 @@ nav ul li a{
 nav ul li a:hover{
     color: #fca311;
 }
+
+
 
 
 section{
@@ -743,6 +749,172 @@ video {
     display: block;
 }
 
+.live-popup {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: linear-gradient(135deg, #ff0000, #b30000);
+    color: white;
+    padding: 14px 18px;
+    border-radius: 12px;
+    font-weight: bold;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+    z-index: 9999;
+    transform: translateX(120%);
+    opacity: 0;
+    transition: all 0.4s ease;
+}
+
+
+.live-popup.show {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+
+.hidden {
+    display: block;
+
+}
+
+
+
+.pro-live-section {
+    padding: 60px 20px;
+    background: radial-gradient(circle at top, #111, var(--bg));
+    color: var(--text);
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.now-playing {
+    display: inline-block;
+    padding: 10px 18px;
+    background: linear-gradient(135deg, var(--primary), #2d5aa7);
+    border-radius: 30px;
+    font-weight: bold;
+    margin-bottom: 18px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+    animation: popIn 0.4s ease;
+}
+
+@keyframes popIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px) scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+
+.video-area {
+    max-width: 1000px;
+    margin: 100px auto;
+}
+
+.video-area iframe {
+    width: 100%;
+    height: 520px;
+    border-radius: 16px;
+    border: none;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+
+.chat-area {
+    max-width: 1000px;
+    margin: 25px auto 0;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 15px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.chat-area h3 {
+    margin-bottom: 10px;
+    font-size: 18px;
+    color: var(--muted);
+}
+
+.chat-area iframe {
+    width: 100%;
+    height: 420px;
+    border-radius: 12px;
+    border: none;
+}
+
+
+.live-status {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 6px 14px;
+    background: var(--accent);
+    color: black;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 13px;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    0% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.4;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+
+.live-controls {
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.live-controls button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 10px;
+    background: var(--primary);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.live-controls button:hover {
+    background: var(--accent);
+    transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+
+    .video-area iframe {
+        height: 300px;
+    }
+
+    .chat-area iframe {
+        height: 300px;
+    }
+
+    .now-playing {
+        font-size: 14px;
+        padding: 8px 14px;
+    }
+}
 .gallery-section {
     padding: 80px 20px;
     text-align: center;
@@ -1193,29 +1365,133 @@ html {
     scroll-behavior: smooth;
 }
 
-@media (max-width: 300px) {
 
-    nav {
+ @media (max-width: 1024px) {
+
+     nav {
+         padding: 15px 25px;
+     }
+
+     #home {
+         width: 90%;
+         height: auto;
+         margin-top: 30px;
+         border-radius: 25px;
+     }
+
+     .amount-grid {
+         grid-template-columns: repeat(3, 1fr);
+     }
+
+     .Message-container {
+         grid-template-columns: 1fr;
+     }
+
+     .video-grid {
+         grid-template-columns: repeat(2, 1fr);
+     }
+
+     .gallery-container {
+         grid-template-columns: repeat(3, 1fr);
+     }
+ }
+
+
+ @media (max-width: 768px) {
+
+     nav {
+         padding: 10px 15px;
+         border-radius: 15px;
+     }
+
+     nav img {
+         width: 40px;
+         height: 40px;
+     }
+
+     nav ul {
+         margin-top: 8px;
+         gap: 5px;
+     }
+
+     nav ul li {
+         margin: 6px 0;
+     }
+
+     nav ul li a {
+         font-size: 14px;
+     }
+
+     .menu-toggle {
+         font-size: 24px;
+     }
+ }
+
+ 
+ @media (max-width: 480px) {
+
+     body {
+         font-size: 10px;
+     }
+
+     nav {
+         padding: 5px;
+     }
+
+     #home {
+         width: 100%;
+         margin: 10px 0;
+         border-radius: 15px;
+     }
+
+     #home h1 {
+         font-size: 22px;
+     }
+
+     .cta-section h2 {
+         font-size: 24px;
+     }
+
+     .amount-grid {
+         grid-template-columns: repeat(2, 1fr);
+         gap: 8px;
+     }
+
+     .amount-btn {
+         padding: 10px;
+         font-size: 13px;
+     }
+
+     .gallery-container {
+         grid-template-columns: 1fr;
+     }
+
+     .form-box {
+         padding: 20px;
+     }
+
+     button,
+     .donate-btn {
+         font-size: 14px;
+         padding: 12px;
+     }
+ }
+@media (max-width: 768px) {
+    .live-layout {
         flex-direction: column;
     }
 
-    nav ul {
-        flex-direction: column;
-        width: 100%;
-        display: none;
-        background: #1f3b73;
-        text-align: center;
-    }
-
-    nav ul.active {
-        display: flex;
-    }
-
-    .menu-toggle {
-        display: block;
-        margin-top: 10px;
+    .video-area iframe,
+    .chat-area iframe {
+        height: 300px;
     }
 }
 
-
-
+@media (max-width: 768px) {
+    .live-popup {
+        top: 10px;
+        right: 10px;
+        left: 10px;
+        text-align: center;
+    }
+}
